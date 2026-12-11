@@ -10,6 +10,8 @@
 | **Part B** Run2 | 3년 데이터: 시간 분석 → 결합 피트 → 신호 관측 → 예측과 비교 | `docs/guide_partB` |
 | 참고서 | 용어집과 개념 정리. 모르는 용어가 나오면 여기서 찾습니다 | `docs/reference` |
 
+**처음이라면** 안내문 [`docs/welcome.md`](docs/welcome.md) 부터 읽으세요.
+
 안내서와 참고서는 md 와 pdf 두 가지로 있습니다. GitHub 에서는 md 를 바로 읽을 수 있습니다.
 
 ---
