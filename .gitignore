@@ -1,0 +1,9 @@
+# 학생 작업 폴더: 안내 파일만 추적하고 나머지는 git 이 무시한다
+my_work/*
+!my_work/README.md
+
+# 만들어지는 파일
+*.root
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store

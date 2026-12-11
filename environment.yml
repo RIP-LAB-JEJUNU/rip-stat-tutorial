@@ -1,0 +1,13 @@
+# RIP-LAB 통계 분석 튜토리얼 Python 환경 (olaf 의 공용 환경 rip 과 같은 구성)
+#   conda env create -f environment.yml
+#   conda activate rip-tutorial
+name: rip-tutorial
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy>=2.0
+  - scipy>=1.11
+  - matplotlib>=3.8
+  - iminuit>=2.25
+  - jupyterlab
