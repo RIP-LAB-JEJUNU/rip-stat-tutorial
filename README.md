@@ -45,6 +45,9 @@ cd ~
 git clone https://github.com/RIP-LAB-JEJUNU/rip-stat-tutorial.git
 ```
 
+- Python 환경은 연구실 공용으로 이미 설치되어 있어 각자 설치할 필요가 없습니다. `rip` 은 그 환경을 켜기만 합니다. 공용 환경은 읽기 전용이라 `pip install` 로 패키지를 추가할 수 없습니다.
+- 다른 패키지가 필요하면 교수님께 말씀드리세요.
+
 ### olaf 에서: 작업할 때마다
 
 ```bash
