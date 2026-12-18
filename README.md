@@ -12,6 +12,8 @@
 
 **처음이라면** 안내문 [`docs/welcome.md`](docs/welcome.md) 부터 읽으세요.
 
+> **물리학 특론 · 통계 수업을 듣는 학생**은 [`stat_course/`](stat_course/) 의 안내를 보세요. 주차별 실습 노트북을 Colab 링크로 바로 열 수 있습니다.
+
 안내서와 참고서는 md 와 pdf 두 가지로 있습니다. GitHub 에서는 md 를 바로 읽을 수 있습니다.
 
 ---
@@ -98,5 +100,6 @@ conda activate rip-tutorial
 | `data/release1/` | Run1 데이터와 시뮬레이션 템플릿 (Part 0, A) |
 | `data/release2/` | Run2 데이터 (Part B) |
 | `tools/csv2root.C` | CSV 를 ROOT 파일로 바꾸는 매크로 (ROOT 를 쓰고 싶을 때) |
+| `stat_course/` | 물리학 특론 · 통계 수업 실습 노트북과 슬라이드 (Colab 에서 열림) |
 | `my_work/` | 자기 작업 폴더 (git 이 무시함) |
 | `environment.yml` | 개인 컴퓨터에서 같은 Python 환경을 만들 때 |
